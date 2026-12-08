@@ -1,6 +1,6 @@
 # Hi, I'm Faizal 😎
 
-I'm an Informatics student interested in building websites, desktop apps, and mobile apps. Lately, I've been learning how to collect data from web pages with Python and Beautiful Soup.
+I'm an Informatics student interested in building websites, desktop apps, and mobile apps.
 
 <p align="center">
   <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="38%" alt="">
