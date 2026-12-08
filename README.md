@@ -1,41 +1,28 @@
-## Faizal 😎, Informatics  Student 🧑‍💻
+# Hi, I'm Faizal 😎
 
-I`m a student and I am interested in developing website, dekstop, and mobile 🖥️
+I'm an Informatics student interested in building websites, desktop apps, and mobile apps. Lately, I've been learning how to collect data from web pages with Python and Beautiful Soup.
 
+<p align="center">
+  <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="38%" alt="">
+  <img src="https://media.giphy.com/media/3ohuPrtbCsTGQokn5e/giphy.gif" width="38%" alt="">
+</p>
 
-<img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2Q4MXF0OXZ0NXRlNG1wYjFhcGZ6OTl1ODBtNWhubGU4ZWFvdjNlcSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SWoSkN6DxTszqIKEqv/giphy.gif"/><img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExMHF4b2J6bTJvNmJjZ21yanY1ZGp6MXNtdmtydjJiMjNvdWVvemc4OCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3ohuPrtbCsTGQokn5e/giphy.gif"/>
+## What I'm learning 🧑‍💻
 
+| Area | Technologies |
+| --- | --- |
+| Web development | PHP, Laravel, JavaScript, Tailwind CSS |
+| Programming | Python, Java |
+| Databases | MySQL |
+| Tools | npm |
 
+## My GitHub stats 📊
 
+<p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Andrr008&amp;theme=tokyonight" width="49%" alt="Faizal's GitHub stats, including commits, pull requests, and stars">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Andrr008&amp;theme=tokyonight" width="49%" alt="Most common languages across Faizal's repositories">
+</p>
 
+![Faizal's GitHub contributions over the past year](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Andrr008&theme=tokyonight)
 
-
-
-
-## What I Learn 🔧
-![What I Learn](https://skillicons.dev/icons?i=php,laravel,npm,js,java,tailwind,python,mysql)
-
-## My Stats
-![Top Langs](https://ghstats.dev/api/langs?username=Andrr008&theme=radical&border_radius=5)  ![Contribution Sparkline](https://ghstats.dev/api/sparkline?username=Andrr008&theme=sunset&days=90&width=400&height=120&border_radius=3)
-
-
-![GitHub stats](https://ghstats.dev/api/card?username=Andrr008&theme=ocean&border_radius=5)
-
-
-
-
-
-<!--
-**Andrr008/Andrr008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Explore my repositories →](https://github.com/Andrr008?tab=repositories)
